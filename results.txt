@@ -1,0 +1,17 @@
+U001,Ravi,CS,65,B
+U002,Raaju,CS,83,A
+U003,Aryan,CS,85,A
+U004,Ayali,CS,55,C
+U005,Aathira,CS,41,F
+U006,Amani,CS,25,F
+U007,Kalai,CS,58,C
+U008,Yaan,CS,83,A
+U009,Kevi,CS,15,F
+U010,Kelin,CS,70,B
+
+--- Summary Report ---
+Pass Percentage     : 70.00%
+Fail Percentage     : 30.00%
+Average Mark        : 58.00
+Highest Mark        : 85
+Lowest Mark         : 15

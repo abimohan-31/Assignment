@@ -1,0 +1,10 @@
+U001,Ravi,CS,65
+U002,Raaju,CS,83
+U003,Aryan,CS,85
+U004,Ayali,CS,55
+U005,Aathira,CS,41
+U006,Amani,CS,25
+U007,Kalai,CS,58
+U008,Yaan,CS,83
+U009,Kevi,CS,15
+U010,Kelin,CS,70
