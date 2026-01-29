@@ -7,4 +7,5 @@ U006,Amani,CS,25
 U007,Kalai,CS,58
 U008,Yaan,CS,83
 U009,Kevi,CS,15
-U010,Kelin,CS,70
+U010,Kelin,CS,7
+U012,Abi,ME,90

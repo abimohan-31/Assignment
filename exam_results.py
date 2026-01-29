@@ -3,7 +3,7 @@ import os
 def data():
     stu_detail = []
     try:
-        path = "/home/uki-technology-school/Desktop/Python/Assignment/student.txt"
+        path = "student.txt"
         print(f"Reading from: {path}")
         if not os.path.exists(path):
             print("File does not exist!")
@@ -50,9 +50,9 @@ def grading(mark):
 
 def results(stu_detail):
     try:
-        os.makedirs('/home/uki-technology-school/Desktop/Python/Assignment/', exist_ok=True)
+        os.makedirs('results/', exist_ok=True)
 
-        with open('/home/uki-technology-school/Desktop/Python/Assignment/results.txt', 'w') as result:
+        with open('results.txt', 'w') as result:
             for data in stu_detail:
                 grade = grading(int(data[-1]))
                 data.append(grade)
@@ -107,13 +107,58 @@ def searching(stu_detail, stu_id):
             return
     print("Student ID not found.")
 
+def add_student():
+    print("\n--- Add New Student Record ---")
+    stu_id = input("Enter Student ID: ").strip()
+    name = input("Enter Student Name: ").strip()
+    subject = input("Enter Subject: ").strip()
+    try:
+        mark = int(input("Enter Mark (0-100): ").strip())
+        if mark < 0 or mark > 100:
+            print("Invalid mark! Must be between 0 and 100.")
+            return
+    except ValueError:
+        print("Invalid input! Mark must be a number.")
+        return
 
-students_detail = data()
+    record = f"{stu_id},{name},{subject},{mark}\n"
+    try:
+        with open("student.txt", "a") as file:
+            file.write(record)
+        print("Student record added successfully!")
+    except Exception as e:
+        print(f"Error adding record: {e}")
 
-if students_detail:
-    results(students_detail)
-else:
-    print("No records found")
+def main():
+    while True:
+        print("\n--- Exam Result Management System ---")
+        print("1. Add Student Record")
+        print("2. Generate and View Results")
+        print("3. Search Student")
+        print("4. Exit")
+        
+        choice = input("\nSelect an option: ").strip()
+        
+        if choice == '1':
+            add_student()
+        elif choice == '2':
+            students_detail = data()
+            if students_detail:
+                results(students_detail)
+            else:
+                print("No records found to process.")
+        elif choice == '3':
+            students_detail = data()
+            if students_detail:
+                search = input('\nInput student ID to search: ').strip()
+                searching(students_detail, search)
+            else:
+                print("No records found to search.")
+        elif choice == '4':
+            print("Exiting...")
+            break
+        else:
+            print("Invalid choice! Please try again.")
 
-search = input('\nInput student ID to search: ').strip()
-searching(students_detail, search)
+if __name__ == "__main__":
+    main()

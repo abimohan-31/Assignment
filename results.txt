@@ -7,11 +7,12 @@ U006,Amani,CS,25,F
 U007,Kalai,CS,58,C
 U008,Yaan,CS,83,A
 U009,Kevi,CS,15,F
-U010,Kelin,CS,70,B
+U010,Kelin,CS,7,F
+U012,Abi,ME,90,A
 
 --- Summary Report ---
-Pass Percentage     : 70.00%
-Fail Percentage     : 30.00%
-Average Mark        : 58.00
-Highest Mark        : 85
-Lowest Mark         : 15
+Pass Percentage     : 63.64%
+Fail Percentage     : 36.36%
+Average Mark        : 55.18
+Highest Mark        : 90
+Lowest Mark         : 7
